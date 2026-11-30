@@ -1,4 +1,4 @@
-# Hi there, I'm [Your Name] 👋
+# Hi there, I'm Hà Tuấn Minh 👋
 
 ### 🛡️ Aspiring SOC Analyst | 3rd Year Student at HUTECH
 
@@ -14,7 +14,7 @@ I am a Cybersecurity student passionate about threat hunting, incident response,
 ### 🎓 Education
 *   **Ho Chi Minh City University of Technology (HUTECH)**
     *   Major: Information Technology / Cybersecurity
-    *   Expected Graduation: [Năm tốt nghiệp của bạn]
+    *   Expected Graduation: 2028
 
 ### 🚀 Projects & Labs
 *   **[Tên dự án 1 - Ví dụ: Python Log Parser]** (Coming Soon)
@@ -28,9 +28,8 @@ I am a Cybersecurity student passionate about threat hunting, incident response,
 *   [Ví dụ: ISC2 Certified in Cybersecurity / Google Cybersecurity Professional]
 
 ### 📬 Connect with me
-*   **Email:** [Your Email Address]
+*   **Email:** kevinminh72@gmail.com
 *   **LinkedIn:** [Your LinkedIn Profile URL]
-*   **GitHub:** [Link đến profile này]
 
 ---
 *“The goal is not to be perfect, but to be better than yesterday.”*
